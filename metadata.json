@@ -1,0 +1,6 @@
+{
+  "name": "Takt",
+  "description": "A tactile browser-based groovebox, analog step sequencer, polyphonic chord studio, and modular audio mixer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
